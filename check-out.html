@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Check Out</title>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.3/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.css" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+
+  <body class="p-body">
+    <!-- start header -->
+    <header class="header">
+      <div class="header-contact shadow-sm">
+        <div class="container">
+          <nav class="d-flex justify-content-between align-items-center navbar-expand-lg">
+            <div class="col-lg-2 col-2 d-flex align-items-center">
+              <a class="navbar-brand logo d-none d-lg-block" href="index.html">
+                <img src="images/logo22.png" alt="" />
+              </a>
+              <button class="border-0 icon-menu" type="button" id="navbarSideCollapse" aria-label="Toggle navigation">
+                <i class="bi bi-list fa-xl"></i>
+                <span class="text-white ms-2">Каталог</span>
+              </button>
+            </div>
+            <div class="col-lg-5 col-8">
+              <div class="item-search">
+                <div class="input-group search d-none d-lg-flex">
+                  <span class="input-group-text">
+                    <i class="fa fa-search text-secondary fa-sm"></i>
+                  </span>
+                  <input type="text" class="form-control border-start-0 bg-light" placeholder="Найти масло сливочное" />
+                </div>
+                <a class="navbar-brand logo d-flex d-lg-none justify-content-center" href="#">
+                  <img src="images/logo22.png" alt="" />
+                </a>
+              </div>
+            </div>
+            <div class="cart d-flex justify-content-end d-lg-none col-lg-3 col-2">
+              <a href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight" class="d-flex align-items-center"><i class="bi bi-cart fa-lg me-2"></i></a>
+            </div>
+            <div class="col-xl-3 col-lg-4">
+              <div class="navbar-collapse offcanvas-collapse" id="navbarSideCollapse">
+                <div class="logo d-flex align-items-center d-lg-none mb-4">
+                  <a class="navbar-brand logo" href="index.html">
+                    <img src="images/logo22.png" alt="" />
+                    <div class="phone-item">
+                      <a class="fs-4 fw-bolder text-white" href="tel:123-456-7890">+ 123-456-7890</a>
+                    </div>
+                  </a>
+                </div>
+                <ul class="phone d-flex align-items-center d-none d-lg-flex">
+                  <li>
+                    <a href="#" class="d-flex align-items-center"><i class="bi bi-telephone-minus me-2 fa-lg"></i>123456789</a>
+                  </li>
+                  <li>
+                    <a href="#" class="d-flex align-items-center"> <span>%</span>Скидки</a>
+                  </li>
+                  <li class="cart">
+                    <a href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight" class="d-flex align-items-center">
+                      <i class="bi bi-cart me-2"></i>
+                      Корзина</a
+                    >
+                  </li>
+                </ul>
+                <ul class="me-auto mb-2 mb-lg-0 list-menu d-block d-lg-none">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#all-categories" class="all-categorie d-flex justify-content-between align-items-center mb-3">
+                    <h6 class="fs-4 text-white">
+                      <i class="bi bi-list fa-xl"></i>
+                      Каталог товаров
+                    </h6>
+                    <i class="fa-solid fa-angle-right text-white"></i>
+                  </a>
+                  <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+                  <li class="nav-item dropdown d-none d-lg-block">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Средства для стирки </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="#"> Роллы Суши</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><hr class="dropdown-divider" /></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown d-none d-lg-block">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Средства для стирки </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="#"> Роллы Суши</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><hr class="dropdown-divider" /></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item"><a class="nav-link">ЛапшаСупы</a></li>
+                  <li class="nav-item"><a class="nav-link">ЛапшаСупы</a></li>
+                  <li class="nav-item"><a class="nav-link">закуски</a></li>
+                  <li class="nav-item"><a class="nav-link">закуски</a></li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <div class="nav-link-item p-2 d-none d-lg-block">
+        <div class="container">
+          <ul class="d-flex me-auto mb-2 mb-lg-0 list-menu">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Средства для стирки </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#"> Роллы Суши</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Средства для стирки </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#"> Роллы Суши</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link">ЛапшаСупы</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">ЛапшаСупы</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">закуски</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">закуски</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <div class="item-search container d-block d-lg-none my-3">
+      <div class="input-group search">
+        <span class="input-group-text">
+          <i class="fa fa-search text-secondary fa-sm"></i>
+        </span>
+        <input type="text" class="form-control border-start-0 bg-light" placeholder="Найти масло сливочное" />
+      </div>
+    </div>
+    <!-- End header -->
+
+    <!-- start check-out  -->
+    <div class="check-out pt-5 p-sm-5 bg-light">
+      <div class="container">
+        <div class="title">
+          <h3 class="fw-bolder">Оформление заказа</h3>
+        </div>
+        <div class="row">
+          <div class="col-lg-8 mb-3">
+            <div class="bg-white p-3 rounded-3">
+              <div class="desc">
+                <h4 class="fw-bolder">Укажите контактные данные</h4>
+                <p>Мы используем контактные данные только для информирования вас о заказе</p>
+              </div>
+              <form method="post" action="">
+                <div class="col mt-3">
+                  <input type="text" name="name" class="form-control w-100" id="name" placeholder="Ваше имя и фамилия *" required="" />
+                </div>
+                <div class="row mt-3">
+                  <div class="col">
+                    <input type="text" name="name" class="form-control w-100" id="name" placeholder="Ваш телефон *" required="" />
+                  </div>
+                  <div class="col">
+                    <input type="email" name="Telephone" class="form-control w-100" id="Telephone" placeholder="Ваш Email *" required="" />
+                  </div>
+                </div>
+                <div class="col mt-3">
+                  <input type="text" name="name" class="form-control w-100" id="name" placeholder="Адрес доставки *" required="" />
+                </div>
+                <div class="check-radio mt-4">
+                  <h5 class="fw-bolder">Выберите способ оплаты</h5>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1" />
+                    <label class="form-check-label" for="flexRadioDefault1"> Наличными при получении </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked="" />
+                    <label class="form-check-label" for="flexRadioDefault2"> Картой онлайн </label>
+                    <img src="images/visa.svg" alt="" />
+                    <img src="images/mastercard.svg" alt="" />
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault3" checked="" />
+                    <label class="form-check-label" for="flexRadioDefault3"> Элсом </label>
+                    <img src="images/elsom.png" alt="" class="img-fluid" />
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault4" checked="" />
+                    <label class="form-check-label" for="flexRadioDefault4"> О!Деньги </label>
+                    <img src="images/owallet.svg" alt="" />
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-3">
+            <div class="check-out-order bg-white p-3 rounded-3">
+              <h4 class="fw-bolder">Итог заказа</h4>
+              <div class="d-flex justify-content-between mt-3">
+                <h6>Товаров:</h6>
+                <h6>1</h6>
+              </div>
+              <div class="d-flex justify-content-between mt-3">
+                <h6>Сумма:</h6>
+                <h6>5990 с</h6>
+              </div>
+              <div class="d-flex justify-content-between mt-3">
+                <h6>Скидка:</h6>
+                <h6>-0 с</h6>
+              </div>
+              <div class="d-flex justify-content-between mt-3">
+                <h6>Доставка:</h6>
+                <h6>Уточнить у оператора</h6>
+              </div>
+              <div class="d-flex justify-content-between mt-3 border border-2 border-end-0 border-start-0 p-2">
+                <h6 class="fw-bolder">Итого:</h6>
+                <h6 class="fw-bolder">5990 с</h6>
+              </div>
+              <div class="row mt-3">
+                <div class="col-12">
+                  <p class="text-secondary">Нажимая кнопку «Перейти к оплате заказа» вы соглашаетесь с Политикой обработки ваших персональных данных, а так же с Правилами оплаты банка-эмитента</p>
+                </div>
+                <div class="col-12">
+                  <div class="send mt-3">
+                    <button type="submit" class="btn bg-success w-100">Перейти к оплате заказа</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End  check-out -->
+
+    <!-- satrt footer -->
+    <footer class="footer bg-light p-sm-5 p-2 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="logo d-none d-sm-block">
+              <img src="images/logo22.png" alt="" />
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <h5 class="fw-bolder">About Us</h5>
+            <ul class="list-unstyled item">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Payment</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <h5 class="fw-bolder">Links</h5>
+            <ul class="list-unstyled item">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Payment</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <h5 class="fw-bolder">Fallow us</h5>
+            <ul class="list-unstyled media d-flex justify-content-between d-sm-block">
+              <li>
+                <a href="#"><i class="fa-brands fa-facebook fa-lg"></i>Facebook</a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-instagram fa-lg"></i>Instagram</a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-whatsapp fa-lg"></i>Whatsapp</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- End footer -->
+
+    <!-- start offcanvas cart -->
+    <div class="offcanvas-cart">
+      <div class="offcanvas offcanvas-end cart-desc shadow" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel" aria-modal="true" role="dialog" style="visibility: visible">
+        <div class="offcanvas-header bg-light">
+          <a href="#" class="text-secondary fw-bolder">Cart</a>
+          <button class="btn-close close-cart text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body cart-body p-0 pb-3">
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3350992H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3410109H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3366450H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3422745H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/vegetables.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3350992H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/children.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/household-chemicals.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="add-check border-top">
+            <h6 class="fw-bolder">4 870,00 ₽ <span class="text-danger">скидка 8 428,00 ₽</span></h6>
+            <a href="check-out.html" type="button" class="btn my-2 px-5"> Оформить заказ </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End offcanvas cart -->
+
+    <!-- start all-categories -->
+    <div class="modal all-categories" id="all-categories" tabindex="-1" aria-labelledby="all-categoriesLabel" aria-hidden="true" style="display: none">
+      <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <a href="#" data-bs-dismiss="modal" aria-label="Close"><i class="fa-solid fa-angle-left"></i></a>
+            <h5 class="modal-title m-auto">All categories</h5>
+            <button type="button" class="btn-close p-0 m-0" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body categories-body p-2">
+            <div class="collapse-item p-2 mb-2">
+              <a href="#" class="link d-flex justify-content-between" data-bs-toggle="modal" data-bs-target="#category-details">
+                <div class="head">
+                  <span>Каталог товаров</span>
+                </div>
+                <span class="text-secondary"><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </div>
+            <div class="collapse-item p-2 mb-2">
+              <a href="#" class="link d-flex justify-content-between" data-bs-toggle="modal" data-bs-target="#category-details">
+                <div class="head">
+                  <span>Каталог товаров</span>
+                </div>
+                <span class="text-secondary"><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </div>
+            <div class="collapse-item p-2 mb-2">
+              <a href="#" class="link d-flex justify-content-between" data-bs-toggle="modal" data-bs-target="#category-details">
+                <div class="head">
+                  <span>Каталог товаров</span>
+                </div>
+                <span class="text-secondary"><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </div>
+            <div class="collapse-item p-2 mb-2">
+              <a href="#" class="link d-flex justify-content-between" data-bs-toggle="modal" data-bs-target="#category-details">
+                <div class="head">
+                  <span>Каталог товаров</span>
+                </div>
+                <span class="text-secondary"><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End all-categories -->
+
+    <!-- start category-details -->
+    <div class="modal category-details" id="category-details" tabindex="-1" aria-labelledby="category-detailsLabel" aria-hidden="true" style="display: none">
+      <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#all-categories" class="modal-title"><i class="fa-solid fa-angle-left"></i></a>
+            <h6 class="m-auto fw-bolder">Каталог товаров</h6>
+            <button type="button" class="btn-close m-0 p-0" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body categories-body p-0">
+            <ul class="list-group">
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End category-details -->
+
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

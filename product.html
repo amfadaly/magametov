@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>product</title>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.3/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.css" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+
+  <body class="p-body">
+    <!-- start header -->
+    <header class="header">
+      <div class="header-contact shadow-sm">
+        <div class="container">
+          <nav class="d-flex justify-content-between align-items-center navbar-expand-lg">
+            <div class="col-lg-2 col-2 d-flex align-items-center">
+              <a class="navbar-brand logo d-none d-lg-block" href="index.html">
+                <img src="images/logo22.png" alt="" />
+              </a>
+              <button class="border-0 icon-menu" type="button" id="navbarSideCollapse" aria-label="Toggle navigation">
+                <i class="bi bi-list fa-xl"></i>
+                <span class="text-white ms-2">Каталог</span>
+              </button>
+            </div>
+            <div class="col-lg-5 col-8">
+              <div class="item-search">
+                <div class="input-group search d-none d-lg-flex">
+                  <span class="input-group-text">
+                    <i class="fa fa-search text-secondary fa-sm"></i>
+                  </span>
+                  <input type="text" class="form-control border-start-0 bg-light" placeholder="Найти масло сливочное" />
+                </div>
+                <a class="navbar-brand logo d-flex d-lg-none justify-content-center" href="#">
+                  <img src="images/logo22.png" alt="" />
+                </a>
+              </div>
+            </div>
+            <div class="cart d-flex justify-content-end d-lg-none col-lg-3 col-2">
+              <a href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight" class="d-flex align-items-center"><i class="bi bi-cart fa-lg me-2"></i></a>
+            </div>
+            <div class="col-xl-3 col-lg-4">
+              <div class="navbar-collapse offcanvas-collapse" id="navbarSideCollapse">
+                <div class="logo d-flex align-items-center d-lg-none mb-4">
+                  <a class="navbar-brand logo" href="index.html">
+                    <img src="images/logo22.png" alt="" />
+                    <div class="phone-item">
+                      <a class="fs-4 fw-bolder text-white" href="tel:123-456-7890">+ 123-456-7890</a>
+                    </div>
+                  </a>
+                </div>
+                <ul class="phone d-flex align-items-center d-none d-lg-flex">
+                  <li>
+                    <a href="#" class="d-flex align-items-center"><i class="bi bi-telephone-minus me-2 fa-lg"></i>123456789</a>
+                  </li>
+                  <li>
+                    <a href="#" class="d-flex align-items-center"> <span>%</span>Скидки</a>
+                  </li>
+                  <li class="cart">
+                    <a href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight" class="d-flex align-items-center">
+                      <i class="bi bi-cart me-2"></i>
+                      Корзина</a
+                    >
+                  </li>
+                </ul>
+                <ul class="me-auto mb-2 mb-lg-0 list-menu d-block d-lg-none">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#all-categories" class="all-categorie d-flex justify-content-between align-items-center mb-3">
+                    <h6 class="fs-4 text-white">
+                      <i class="bi bi-list fa-xl"></i>
+                      Каталог товаров
+                    </h6>
+                    <i class="fa-solid fa-angle-right text-white"></i>
+                  </a>
+                  <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+                  <li class="nav-item dropdown d-none d-lg-block">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Средства для стирки </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="#"> Роллы Суши</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><hr class="dropdown-divider" /></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown d-none d-lg-block">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Средства для стирки </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="#"> Роллы Суши</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><hr class="dropdown-divider" /></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item"><a class="nav-link">ЛапшаСупы</a></li>
+                  <li class="nav-item"><a class="nav-link">ЛапшаСупы</a></li>
+                  <li class="nav-item"><a class="nav-link">закуски</a></li>
+                  <li class="nav-item"><a class="nav-link">закуски</a></li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <div class="nav-link-item p-2 d-none d-lg-block">
+        <div class="container">
+          <ul class="d-flex me-auto mb-2 mb-lg-0 list-menu">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Средства для стирки </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#"> Роллы Суши</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Средства для стирки </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#"> Роллы Суши</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link">ЛапшаСупы</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">ЛапшаСупы</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">закуски</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">закуски</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <div class="item-search container d-block d-lg-none my-3">
+      <div class="input-group search">
+        <span class="input-group-text">
+          <i class="fa fa-search text-secondary fa-sm"></i>
+        </span>
+        <input type="text" class="form-control border-start-0 bg-light" placeholder="Найти масло сливочное" />
+      </div>
+    </div>
+    <!-- End header -->
+
+    <!-- start product ------ -->
+    <div class="product pt-3">
+      <div class="container">
+        <ul class="list">
+          <li><a href="#">Главная</a></li>
+          <li><a href="#">Косметика, личная гигиена</a></li>
+          <li><a href="#">Туалетная бумага</a></li>
+          <li><a href="#">Zewa</a></li>
+          <li><a href="#"> Туалетная бумага Zewa Плюс белая 2-слойная 12 рулонов</a></li>
+        </ul>
+        <div class="row mt-5">
+          <div class="col-lg-6">
+            <div class="row flex-column-reverse flex-md-row">
+              <div class="col-md-3 mb-3">
+                <div class="product-img d-flex justify-content-center d-md-block">
+                  <img onmousemove="preview.src= img1.src" src="images/3351019H.webp" alt="" name="img1" />
+                  <img onmousemove="preview.src= img2.src" src="images/3256104H.webp" alt="" name="img2" />
+                  <img onmousemove="preview.src= img3.src" src="images/3055557H.webp" alt="" name="img3" />
+                </div>
+              </div>
+              <div class="col-md-9 mb-3">
+                <div class="img-preview shadow-sm m-md-0 m-auto" data-scale="1.4">
+                  <a href="#" class="dslc-lightbox-image img_producto">
+                    <img src="images/3055557H.webp" alt="" class="img-fluid img_producto" name="preview" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="product-desc bg-white border-light rounded">
+              <div class="p-3">
+                <div class="d-flex desc">
+                  <span class="text-white bg-danger">45%</span>
+                  <span class="bg-info text-white ms-2">Хит продаж</span>
+                </div>
+                <h4 class="fw-bolder mt-3">Шоколад ВкусВилл горький 85% 100 г</h4>
+                <div class="d-flex align-items-center star my-2">
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <span class="text-success ms-2">9 отзывов</span>
+                  <span class="text-secondary ms-4">Арт. 3393401</span>
+                </div>
+                <div class="price mt-3">
+                  <h3 class="text-danger">219,00 ₽</h3>
+                  <h6 class="text-decoration-line-through text-secondary">219,00 ₽</h6>
+                </div>
+                <div class="add-cart d-flex align-items-center mt-3 col-md-9">
+                  <button class="btn mt-2 bg-success text-white px-5 fw-bolder">+<i class="bi bi-cart me-2"></i>В корзину</button>
+                  <button class="btn mt-2 bg-success ms-2"><i class="fa-brands fa-whatsapp text-white fa-lg"></i></button>
+                </div>
+              </div>
+              <div class="delivery-info bg-light mt-3 p-3">
+                <span class="fw-bolder">Доставка ?</span>
+                <span class="d-block text-secondary">завтра, 20 октября</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- product-tap -->
+    <div class="product-tap mt-5">
+      <div class="container">
+        <ul class="nav nav-tabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link border-0 active pb-2" id="characteristics-tab" data-bs-toggle="tab" data-bs-target="#characteristics" role="tab" aria-controls="characteristics" aria-selected="true">О товаре</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link border-0 d-flex align-items-center pb-2" id="description-tab" data-bs-toggle="tab" data-bs-target="#description" role="tab" aria-controls="description" aria-selected="false">
+              video
+              <div class="d-flex align-items-center star ms-2">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </button>
+          </li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane show border-0 active" id="characteristics">
+            <div class="characteristics mt-3 col-lg-6">
+              <p>Цена за фасованный товар указана с учетом максимально возможного веса фасовки. Итоговая стоимость может отличаться в меньшую сторону и указывается в товарном чеке.</p>
+            </div>
+          </div>
+          <div class="tab-pane" id="description">
+            <div class="video col-sm-4 mt-3">
+              <iframe class="rounded-3" width="100%" height="200" src="https://www.youtube.com/embed/tgbNymZ7vqY"> </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- start product -->
+    <div class="carousel-card mt-5">
+      <div class="container">
+        <div class="title">
+          <h4 class="fw-bolder">test test</h4>
+        </div>
+        <div class="row mt-3">
+          <div class="col-xl-2 col-lg-4 col-6 mb-3">
+            <div class="box p-3">
+              <a href="product.html">
+                <div class="desc-info">
+                  <span> Хит продаж </span>
+                </div>
+                <img src="images/3410109H.webp" class="img-fluid" alt="" />
+                <div class="d-flex star my-2">
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                </div>
+                <p>Арбуз Аривера Organic сорт Продюсер 8.0-12.0 кг</p>
+                <div class="price">
+                  <div class="">
+                    <h6 class="fw-bolder m-0">1 109,00 p</h6>
+                    <span class="text-decoration-line-through text-secondary">1 109,00 p</span>
+                  </div>
+                  <button class="btn mt-2">+<i class="bi bi-cart"></i></button>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-2 col-lg-4 col-6 mb-3">
+            <div class="box p-3">
+              <a href="product.html">
+                <div class="desc">
+                  <span>-45%</span>
+                </div>
+                <img src="images/3350992H.webp" class="img-fluid" alt="" />
+                <div class="d-flex star my-2">
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                </div>
+                <p>Арбуз Аривера Organic сорт ПродюсерПродюсерПродюсерПродюсерПродюсер 8.0-12.0 кг</p>
+                <div class="price">
+                  <div class="">
+                    <h6 class="text-danger fw-bolder m-0">1 109,00 p</h6>
+                    <span class="text-decoration-line-through text-secondary">1 109,00 p</span>
+                  </div>
+                  <button class="btn mt-2">+<i class="bi bi-cart"></i></button>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-2 col-lg-4 col-6 mb-3">
+            <div class="box p-3">
+              <a href="product.html">
+                <img src="images/3422745H.webp" class="img-fluid" alt="" />
+                <div class="d-flex star my-2">
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                </div>
+                <p>Арбуз Аривера Organic сорт Продюсер 8.0-12.0 кг</p>
+                <div class="price">
+                  <div class="">
+                    <h6 class="text-danger fw-bolder m-0">1 109,00 p</h6>
+                  </div>
+                  <button class="btn mt-2">+<i class="bi bi-cart"></i></button>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-2 col-lg-4 col-6 mb-3">
+            <div class="box p-3">
+              <a href="product.html">
+                <div class="desc-info">
+                  <span> Хит продаж </span>
+                </div>
+                <img src="images/3055557H.webp" class="img-fluid" alt="" />
+                <div class="d-flex star my-2">
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                </div>
+                <p>Арбуз Аривера Organic сорт Продюсер 8.0-12.0 кг</p>
+                <div class="price">
+                  <div class="">
+                    <h6 class="fw-bolder m-0">1 109,00 p</h6>
+                    <span class="text-decoration-line-through text-secondary">1 109,00 p</span>
+                  </div>
+                  <button class="btn mt-2">+<i class="bi bi-cart"></i></button>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-2 col-lg-4 col-6 mb-3">
+            <div class="box p-3">
+              <a href="product.html">
+                <div class="desc-info">
+                  <span> Хит продаж </span>
+                </div>
+                <img src="images/3055557H.webp" class="img-fluid" alt="" />
+                <div class="d-flex star my-2">
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                </div>
+                <p>Арбуз Аривера Organic сорт Продюсер 8.0-12.0 кг</p>
+                <div class="price">
+                  <div class="">
+                    <h6 class="fw-bolder m-0">1 109,00 p</h6>
+                    <span class="text-decoration-line-through text-secondary">1 109,00 p</span>
+                  </div>
+                  <button class="btn mt-2">+<i class="bi bi-cart"></i></button>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-xl-2 col-lg-4 col-6 mb-3">
+            <div class="box p-3">
+              <a href="product.html">
+                <img src="images/3422745H.webp" class="img-fluid" alt="" />
+                <div class="d-flex star my-2">
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                  <i class="fa-solid fa-star fa-sm"></i>
+                </div>
+                <p>Арбуз Аривера Organic сорт Продюсер 8.0-12.0 кг</p>
+                <div class="price">
+                  <div class="">
+                    <h6 class="text-danger fw-bolder m-0">408,00 ₽</h6>
+                  </div>
+                  <div class="increment d-flex align-items-center mt-2">
+                    <button class="btn bg-light border" id="">
+                      <i class="fa-solid fa-minus"></i>
+                    </button>
+                    <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                    <button class="btn bg-light border" id="">
+                      <i class="fa-solid fa-plus"></i>
+                    </button>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End product -------- -->
+
+    <!-- satrt footer -->
+    <footer class="footer bg-light p-sm-5 p-2 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class="logo d-none d-sm-block">
+              <img src="images/logo22.png" alt="" />
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <h5 class="fw-bolder">About Us</h5>
+            <ul class="list-unstyled item">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Payment</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <h5 class="fw-bolder">Links</h5>
+            <ul class="list-unstyled item">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Payment</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <h5 class="fw-bolder">Fallow us</h5>
+            <ul class="list-unstyled media d-flex justify-content-between d-sm-block">
+              <li>
+                <a href="#"><i class="fa-brands fa-facebook fa-lg"></i>Facebook</a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-instagram fa-lg"></i>Instagram</a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-whatsapp fa-lg"></i>Whatsapp</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- End footer -->
+
+    <!-- start offcanvas cart -->
+    <div class="offcanvas-cart">
+      <div class="offcanvas offcanvas-end cart-desc shadow" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel" aria-modal="true" role="dialog" style="visibility: visible">
+        <div class="offcanvas-header bg-light">
+          <a href="#" class="text-secondary fw-bolder">Cart</a>
+          <button class="btn-close close-cart text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body cart-body p-0 pb-3">
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3350992H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3410109H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3366450H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3422745H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/vegetables.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/3350992H.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/children.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="item mb-3 pb-3 p-2">
+            <div class="d-flex justify-content-around align-items-center">
+              <div class="cart-img">
+                <img src="images/household-chemicals.webp" alt="" class="img-fluid" />
+              </div>
+              <div class="title">
+                <h6 class="fw-bold name m-0">Product name</h6>
+                <div class="increment d-flex align-items-center mt-2">
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <div class="px-2 p-0 bg-white border mx-2" id="counter">1</div>
+                  <button class="btn bg-light border" id="">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="cart-product">
+                <h6 class="fw-bold text-decoration-line-through">1 20,00 p</h6>
+                <h6 class="fw-bold text-danger m-0">1 109,00 p</h6>
+              </div>
+            </div>
+          </div>
+          <div class="add-check border-top">
+            <h6 class="fw-bolder">4 870,00 ₽ <span class="text-danger">скидка 8 428,00 ₽</span></h6>
+            <a href="check-out.html" type="button" class="btn my-2 px-5"> Оформить заказ </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End offcanvas cart -->
+
+    <!-- start all-categories -->
+    <div class="modal all-categories" id="all-categories" tabindex="-1" aria-labelledby="all-categoriesLabel" aria-hidden="true" style="display: none">
+      <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <a href="#" data-bs-dismiss="modal" aria-label="Close"><i class="fa-solid fa-angle-left"></i></a>
+            <h5 class="modal-title m-auto">All categories</h5>
+            <button type="button" class="btn-close p-0 m-0" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body categories-body p-2">
+            <div class="collapse-item p-2 mb-2">
+              <a href="#" class="link d-flex justify-content-between" data-bs-toggle="modal" data-bs-target="#category-details">
+                <div class="head">
+                  <span>Каталог товаров</span>
+                </div>
+                <span class="text-secondary"><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </div>
+            <div class="collapse-item p-2 mb-2">
+              <a href="#" class="link d-flex justify-content-between" data-bs-toggle="modal" data-bs-target="#category-details">
+                <div class="head">
+                  <span>Каталог товаров</span>
+                </div>
+                <span class="text-secondary"><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </div>
+            <div class="collapse-item p-2 mb-2">
+              <a href="#" class="link d-flex justify-content-between" data-bs-toggle="modal" data-bs-target="#category-details">
+                <div class="head">
+                  <span>Каталог товаров</span>
+                </div>
+                <span class="text-secondary"><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </div>
+            <div class="collapse-item p-2 mb-2">
+              <a href="#" class="link d-flex justify-content-between" data-bs-toggle="modal" data-bs-target="#category-details">
+                <div class="head">
+                  <span>Каталог товаров</span>
+                </div>
+                <span class="text-secondary"><i class="fa-solid fa-angle-right"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End all-categories -->
+
+    <!-- start category-details -->
+    <div class="modal category-details" id="category-details" tabindex="-1" aria-labelledby="category-detailsLabel" aria-hidden="true" style="display: none">
+      <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content">
+          <div class="modal-header bg-light">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#all-categories" class="modal-title"><i class="fa-solid fa-angle-left"></i></a>
+            <h6 class="m-auto fw-bolder">Каталог товаров</h6>
+            <button type="button" class="btn-close m-0 p-0" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body categories-body p-0">
+            <ul class="list-group">
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+              <li class="list border-bottom p-3"><a href="#">Чипсы, орехи, сухофрукты</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End category-details -->
+
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
